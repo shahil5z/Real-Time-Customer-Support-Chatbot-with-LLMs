@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Customer Support</h2>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages will be added here dynamically -->
+        </div>
+        <div class="chat-input">
+            <input type="text" id="message-input" placeholder="Type your message...">
+            <button id="send-button">Send</button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const messageInput = document.getElementById('message-input');
+            const sendButton = document.getElementById('send-button');
+            const chatMessages = document.getElementById('chat-messages');
+
+            function addMessage(content, isUser = false, confidence = null, note = null) {
+                const messageDiv = document.createElement('div');
+                messageDiv.classList.add('message');
+                messageDiv.classList.add(isUser ? 'user-message' : 'bot-message');
+                
+                const messageContent = document.createElement('div');
+                messageContent.textContent = content;
+                messageDiv.appendChild(messageContent);
+                
+                if (confidence !== null && !isUser) {
+                    const confidenceDiv = document.createElement('div');
+                    confidenceDiv.classList.add('confidence');
+                    confidenceDiv.textContent = `Confidence: ${Math.round(confidence * 100)}%`;
+                    messageDiv.appendChild(confidenceDiv);
+                }
+                
+                if (note !== null && !isUser) {
+                    const noteDiv = document.createElement('div');
+                    noteDiv.classList.add('note');
+                    noteDiv.textContent = note;
+                    messageDiv.appendChild(noteDiv);
+                }
+                
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+
+            async function sendMessage() {
+                const message = messageInput.value.trim();
+                if (message === '') return;
+
+                addMessage(message, true);
+                messageInput.value = '';
+
+                try {
+                    const response = await fetch('/api/chat', {  // Updated to use /api/chat endpoint
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({ message: message })
+                    });
+
+                    const data = await response.json();
+                    if (data.error) {
+                        addMessage(`Error: ${data.error}`);
+                    } else {
+                        addMessage(data.answer, false, data.confidence, data.note);
+                    }
+                } catch (error) {
+                    addMessage(`Error: ${error.message}`);
+                }
+            }
+
+            sendButton.addEventListener('click', sendMessage);
+            messageInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    sendMessage();
+                }
+            });
+
+            // Add a welcome message
+            addMessage("Hello! I'm your customer support assistant. How can I help you today?");
+        });
+    </script>
+</body>
+</html>

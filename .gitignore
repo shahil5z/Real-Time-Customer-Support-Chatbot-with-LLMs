@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+venv/*
+
+# Environment variables
+.env
+
+# Docker
+*.pem
+*.dockerignore
+docker run info.txt
+
+# IDE/editor files
+*.vscode/
+*.idea/
+
+# Personal files
+Run-CMD.txt
+
+# Misc
+*.log

@@ -1,0 +1,33 @@
+{
+    "ServiceName": "customer-support-chatbot",
+    "SourceConfiguration": {
+        "ImageRepository": {
+            "ImageIdentifier": "332963772498.dkr.ecr.eu-north-1.amazonaws.com/customer-support-chatbot:latest",
+            "ImageRepositoryType": "ECR",
+            "ImageConfiguration": {
+                "Port": "5000",
+                "RuntimeEnvironmentVariables": {
+                    "OPENAI_API_KEY": "${OPENAI_API_KEY}",
+                    "LANGCHAIN_API_KEY": "${LANGCHAIN_API_KEY}",
+                    "LANGCHAIN_TRACING_V2": "true",
+                    "LANGCHAIN_ENDPOINT": "https://api.smith.langchain.com",
+                    "LANGCHAIN_PROJECT": "customer-support-chatbot"
+                },
+                "StartCommand": "python3 run.py"
+            }
+        },
+        "AutoDeploymentsEnabled": false
+    },
+    "InstanceConfiguration": {
+        "Cpu": "0.25 vCPU",
+        "Memory": "0.5 GB"
+    },
+    "HealthCheckConfiguration": {
+        "Protocol": "HTTP",
+        "Path": "/",
+        "Interval": 10,
+        "Timeout": 5,
+        "HealthyThreshold": 1,
+        "UnhealthyThreshold": 5
+    }
+}
