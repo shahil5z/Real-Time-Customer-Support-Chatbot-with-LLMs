@@ -27,15 +27,13 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 
 ## Features
 
-- Answer frequently asked questions (FAQs) from a structured dataset.  
-- Respond to custom user queries using OpenAI's GPT model.  
-- Returns structured responses with **answer** and **confidence score**.  
-- Escalates low-confidence queries to human support.  
-- Monitors usage, latency, and detects hallucinations using **LangSmith**.  
-- Deployed on **AWS EC2** for real-time global access.  
-- Runs locally for development and testing.  
-
----
+- Answer frequently asked questions (FAQs) from a structured dataset.
+- Respond to custom user queries using OpenAI's GPT model.
+- Returns structured responses with **answer** and **confidence score**.
+- Escalates low-confidence queries to human support.
+- Monitors usage, latency, and detects hallucinations using **LangSmith**.
+- Deployed on **AWS EC2** for real-time global access.
+- Runs locally for development and testing.
 
 ## Project Overview
 
@@ -43,8 +41,6 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 - Environment variables (like OpenAI API key) are stored securely in a `.env` file.  
 - Dockerized for easy deployment.  
 - Supports continuous operation with Docker's auto-restart.  
-
----
 
 ## Deployment
 
@@ -59,8 +55,6 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 - Tracks token usage, latency, and potential hallucinations.  
 - Helps developers monitor chatbot performance in production.  
 
----
-
 ## Usage
 
 1. Ask FAQs or custom questions through the web interface.  
@@ -72,12 +66,10 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 ## Screenshots & GIF
 
 **Web Interface Screenshot:**  
-![Chatbot Screenshot](path/to/screenshot.png)
+![Chatbot Screenshot]([path/to/screenshot.png](https://github.com/shahil5z/Real-Time-Customer-Support-Chatbot-with-LLMs/blob/cb61babc7d18c22dadcd7b8b12022afdb906654e/Sample/1.png))
 
 **Demo GIF:**  
-![Chatbot Demo](path/to/demo.gif)
-
----
+![Chatbot Demo]([path/to/demo.gif](https://github.com/shahil5z/Real-Time-Customer-Support-Chatbot-with-LLMs/blob/cb61babc7d18c22dadcd7b8b12022afdb906654e/Sample/2.gif))
 
 ## Author
 
