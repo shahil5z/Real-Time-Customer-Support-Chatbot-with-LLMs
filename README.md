@@ -66,10 +66,10 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 ## Screenshots & GIF
 
 **Web Interface Screenshot:**  
-![Chatbot Screenshot]([path/to/screenshot.png](https://github.com/shahil5z/Real-Time-Customer-Support-Chatbot-with-LLMs/blob/cb61babc7d18c22dadcd7b8b12022afdb906654e/Sample/1.png))
+-![image alt](https://github.com/shahil5z/Real-Time-Customer-Support-Chatbot-with-LLMs/blob/cb61babc7d18c22dadcd7b8b12022afdb906654e/Sample/1.png)
 
 **Demo GIF:**  
-![Chatbot Demo]([path/to/demo.gif](https://github.com/shahil5z/Real-Time-Customer-Support-Chatbot-with-LLMs/blob/cb61babc7d18c22dadcd7b8b12022afdb906654e/Sample/2.gif))
+![Chatbot Demo](https://github.com/shahil5z/Real-Time-Customer-Support-Chatbot-with-LLMs/blob/212057f44d7d536049f2433a389d13e22651d0a1/Sample/2.gif)
 
 ## Author
 
@@ -81,3 +81,4 @@ Deployed on AWS EC2 using Docker & ECR
 ## License
 
 This project is licensed under the [MIT License](./LICENSE) – see the LICENSE file for details.
+
