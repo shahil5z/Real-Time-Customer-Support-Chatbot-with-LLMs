@@ -19,7 +19,7 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 3. [Deployment](#deployment)  
 4. [Monitoring](#monitoring)  
 5. [Usage](#usage)    
-6. [Screenshots & GIF](#screenshots--gif)  
+6. [Screenshots & Preview](#screenshots--preview) 
 7. [Author](#author)
 8. [License](#License)
 
@@ -63,12 +63,12 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 
 ---
 
-## Screenshots & GIF
+## Screenshots & Preview
 
 **Web Interface Screenshot:**  
 -![image alt](https://github.com/shahil5z/Real-Time-Customer-Support-Chatbot-with-LLMs/blob/cb61babc7d18c22dadcd7b8b12022afdb906654e/Sample/1.png)
 
-**Demo GIF:**  
+**Preview:**  
 ![Chatbot Demo](https://github.com/shahil5z/Real-Time-Customer-Support-Chatbot-with-LLMs/blob/212057f44d7d536049f2433a389d13e22651d0a1/Sample/2.gif)
 
 ## Author
@@ -80,6 +80,7 @@ Shohrab Haque Shahil
 ## License
 
 This project is licensed under the [MIT License](./LICENSE) – see the LICENSE file for details.
+
 
 
 
