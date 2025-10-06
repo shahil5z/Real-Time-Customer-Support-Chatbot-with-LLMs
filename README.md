@@ -74,12 +74,12 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 ## Author
 
 Shohrab Haque Shahil
-Deployed on AWS EC2 using Docker & ECR
 
 ---
 
 ## License
 
 This project is licensed under the [MIT License](./LICENSE) – see the LICENSE file for details.
+
 
 
