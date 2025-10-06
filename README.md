@@ -45,7 +45,7 @@ A **real-time customer support chatbot** built using OpenAI API, capable of answ
 ## Deployment
 
 - The chatbot is hosted on an **AWS EC2 instance**.  
-- Accessible globally at: `http://<EC2-PUBLIC-IP>:8080`  
+- A live demo is available by request please contact me on [LinkedIn](https://www.linkedin.com/in/shohrab-haque/) for temporary access details.
 - Docker ensures the app runs reliably and can be updated easily.  
 - AWS ECR is used to store the Docker image, enabling versioned deployments. 
 
@@ -81,4 +81,5 @@ Deployed on AWS EC2 using Docker & ECR
 ## License
 
 This project is licensed under the [MIT License](./LICENSE) – see the LICENSE file for details.
+
 
